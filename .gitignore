@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+uploads/
+outputs/
+
+*.csv
+*.xlsx
+
+node_modules/
+.env
